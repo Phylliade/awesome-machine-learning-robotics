@@ -64,6 +64,7 @@ Machine Learning is becoming a common technique to address robotics tasks. This 
 * [OpenAI Roboschool](https://github.com/openai/roboschool): A Mujoco clone in bullet, open-source.
 * [Gazebo](http://gazebosim.org/): A simulator used in the ROS suite.
 * [V-REP](http://www.coppeliarobotics.com/): A simulator used with the Poppy project.
+* [BotsTest AI Lab](https://ai.botstest.com/): Free browser-based 3D robotics simulator with 74 official MuJoCo Menagerie robots, 35 3D scenes, 41 tiered tasks, and closed-loop PID/LQR/MPC/ADRC controllers.
 
 ## Robotic platforms
 * [Poppy](https://www.poppy-project.org/en/): An open-source 3D-printed robotic ecosystem (humanoid, torso...)
